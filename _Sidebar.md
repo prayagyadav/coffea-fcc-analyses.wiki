@@ -1,1 +1,1 @@
-[Examples](examples.md)
+[Examples](Examples.md)
